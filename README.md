@@ -25,5 +25,3 @@ The app allows users to browse products, view product details, and manage a shop
 - Clean Architecture
 
 ---
-
-## 📁 Project Structure
