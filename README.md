@@ -1,16 +1,29 @@
-# ecommerce_app
+# 🛒 E-Commerce Flutter App
 
-A new Flutter project.
+A modern Flutter eCommerce application built with Clean Architecture and Riverpod state management.  
+The app allows users to browse products, view product details, and manage a shopping cart.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- Product listing from API
+- Product details screen
+- Shopping cart functionality
+- State management using Riverpod
+- Clean Architecture (feature-based structure)
+- Responsive UI design
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🧱 Tech Stack
+
+- Flutter
+- Dart
+- Riverpod (State Management)
+- HTTP (API calls)
+- Clean Architecture
+
+---
+
+## 📁 Project Structure
